@@ -1,0 +1,5 @@
+path: C:\Users\Prajwal Pandit\Documents\AUTOMATED  INDUSTRIAL  DEFECT  DETECTION  USING  MACHINE LEARNING\wood_dataset\balanced_dataset\split
+
+train: train/images
+val: val/images
+test: test/images
